@@ -1,0 +1,4 @@
+sympy>=1.12
+pint>=0.23
+streamlit>=1.30
+pytest>=8.0
